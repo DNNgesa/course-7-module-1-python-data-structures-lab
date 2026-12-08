@@ -21,7 +21,7 @@ This lab will help you apply Python **data structures** to solve real-world prob
 
 ## Setup Instructions
 
-### Fork and Clone the Repository
+### Fork and Clone the Repository (Done)
 
 1. Go to the provided GitHub repository link.
 2. Fork the repository to your GitHub account.
