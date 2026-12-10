@@ -163,6 +163,39 @@ generator_expression = (n * 2 for n in number_list if n > 3)
 - **Apply generator expressions** for memory efficiency.
 - **Update README** to document functionality.
 
+
+## Implemented Modules & Usage
+
+### Module Overview
+- **`student_data.py`**: Stores student records as `(ID, Name, Major)` tuples inside the `students` list.
+- **`filter.py`**: Implements `filter_students_by_major(student_list, major)` using a list comprehension for case-insensitive filtering by major.
+- **`data_processing.py`**: Implements `format_student_data(student)` to format individual records and `display_students(student_list)` to print all records.
+- **`set_operations.py`**: Implements `unique_majors(student_list)` using a set comprehension to return distinct majors without duplicates.
+- **`data_generator.py`**: Implements `student_generator(student_list, major)` returning a lazy generator expression for memory-efficient iteration over matching students.
+
+### Example Usage
+
+```python
+from student_data import students
+from filter import filter_students_by_major
+from data_processing import display_students
+from set_operations import unique_majors
+from data_generator import student_generator
+
+# Display all student records
+display_students(students)
+
+# Filter students by major (case-insensitive)
+cs_students = filter_students_by_major(students, "computer science")
+
+# Retrieve unique majors as a set
+majors = unique_majors(students)
+
+# Lazily yield matching students using a generator
+math_gen = student_generator(students, "Mathematics")
+print(next(math_gen))
+
+
 ## Conclusion
 
 By mastering **Sequences, List Comprehensions, Generator Expressions, Dictionaries, and Sets**, developers can:
